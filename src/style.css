@@ -1,0 +1,57 @@
+.game-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.game-card img{
+
+    height:350px;
+
+    object-fit:cover;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    left:0;
+
+    right:0;
+
+    bottom:0;
+
+    background:rgba(0,0,0,.8);
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    transform:translateY(100%);
+
+    transition:.3s;
+
+}
+
+.game-card:hover .overlay{
+
+    transform:translateY(0);
+
+}
+
+.game-card:hover{
+
+    transform:scale(1.03);
+
+}

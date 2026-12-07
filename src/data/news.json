@@ -1,0 +1,142 @@
+[
+{
+"id":1,
+"date":"2026-07-20",
+"title":"Resident Evil Requiem Revealed",
+"content":"Capcom announced the next Resident Evil game.",
+"category":"Horror"
+},
+{
+"id":2,
+"date":"2026-07-21",
+"title":"Silksong Release Date Confirmed",
+"content":"Team Cherry officially announced the launch date.",
+"category":"Indie"
+},
+{
+"id":3,
+"date":"2026-07-22",
+"title":"EA FC 27 Gameplay",
+"content":"EA released the first gameplay trailer.",
+"category":"Sports"
+},
+{
+"id": 4,
+"date": "2026-07-23",
+"title": "Cyberpunk 2077 Expansion Announced",
+"content": "CD Projekt Red teased a brand-new expansion for Cyberpunk 2077.",
+"category": "RPG"
+},
+{
+"id": 5,
+"date": "2026-07-24",
+"title": "Minecraft Major Update Released",
+"content": "Mojang introduced new biomes, mobs, and building features.",
+"category": "Sandbox"
+},
+{
+"id": 6,
+"date": "2026-07-25",
+"title": "Valorant New Agent Revealed",
+"content": "Riot Games showcased the abilities of the latest agent.",
+"category": "Shooter"
+},
+{
+"id": 7,
+"date": "2026-07-26",
+"title": "The Witcher 4 Development Update",
+"content": "Developers shared progress on the next Witcher adventure.",
+"category": "RPG"
+},
+{
+"id": 8,
+"date": "2026-07-27",
+"title": "Stardew Valley Receives Free Content",
+"content": "A surprise update added new crops, events, and quests.",
+"category": "Indie"
+},
+{
+"id": 9,
+"date": "2026-07-28",
+"title": "Call of Duty Beta Opens",
+"content": "Players can now join the multiplayer beta this weekend.",
+"category": "Shooter"
+},
+{
+"id": 10,
+"date": "2026-07-29",
+"title": "Forza Horizon Festival Returns",
+"content": "The newest racing event features dozens of fresh vehicles.",
+"category": "Racing"
+},
+{
+"id": 11,
+"date": "2026-07-30",
+"title": "League of Legends Patch Preview",
+"content": "Upcoming balance changes target several popular champions.",
+"category": "MOBA"
+},
+{
+"id": 12,
+"date": "2026-07-31",
+"title": "Hades II Adds New Boss",
+"content": "The latest update introduces a challenging endgame encounter.",
+"category": "Roguelike"
+},
+{
+"id": 13,
+"date": "2026-08-01",
+"title": "Monster Hunter Wilds Event",
+"content": "A limited-time event brings exclusive monsters and rewards.",
+"category": "Action"
+},
+{
+"id": 14,
+"date": "2026-08-02",
+"title": "FIFA Legends Mode Leaked",
+"content": "Rumors suggest a new mode featuring iconic football players.",
+"category": "Sports"
+},
+{
+"id": 15,
+"date": "2026-08-03",
+"title": "Among Us New Roles Added",
+"content": "The update expands gameplay with several unique crewmate roles.",
+"category": "Party"
+},
+{
+"id": 16,
+"date": "2026-08-04",
+"title": "Baldur's Gate 3 DLC Rumored",
+"content": "Fans speculate that a major story expansion is in development.",
+"category": "RPG"
+},
+{
+"id": 17,
+"date": "2026-08-05",
+"title": "Overwatch 2 Summer Event",
+"content": "Blizzard launched seasonal skins, challenges, and game modes.",
+"category": "Shooter"
+},
+{
+"id": 18,
+"date": "2026-08-06",
+"title": "Terraria Crossplay Update",
+"content": "Developers confirmed cross-platform multiplayer support.",
+"category": "Sandbox"
+},
+{
+"id": 19,
+"date": "2026-08-07",
+"title": "Street Fighter 6 New Fighter",
+"content": "Capcom unveiled the next downloadable character.",
+"category": "Fighting"
+},
+{
+"id": 20,
+"date": "2026-08-08",
+"title": "Helldivers 2 New Mission Pack",
+"content": "A free update introduces planets, enemies, and equipment.",
+"category": "Action"
+}
+]

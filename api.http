@@ -1,0 +1,6 @@
+POST https://ducminh.u-mai.top/api/login.php
+
+{
+    "username":"admin",
+    "password":"poopoodoodoo"
+}
